@@ -170,9 +170,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Contact & Support
 
 - **Website**: [manajemenmasjid.id](https://manajemenmasjid.id) *(coming soon)*
-- **Email**: info@manajemenmasjid.id
+- **Email**: ialilham77@gmail.com
 - **GitHub**: [@ial07](https://github.com/ial07)
-- **Issues**: [Report bugs or request features](https://github.com/ial07/ManajemenMasjid/issues)
+- **Issues**: [Report bugs or request features](https://www.instagram.com/ial_ilham/)
 
 ---
 
